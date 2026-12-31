@@ -1,0 +1,9 @@
+# Raw and intermediate data: anyone can re-download it (notebook 01), and the trip parquet is 140 MB.
+data/raw/
+data/ref/
+data/processed/*.parquet
+# Earlier runs kept locally (before the Midway fix)
+notebooks/*-run-2026-12-30.ipynb
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
