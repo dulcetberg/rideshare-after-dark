@@ -21,7 +21,7 @@ PAGE = SITE / "work" / f"{SLUG}.html"
 ASSETS = SITE / SLUG
 CARD = SITE / "images" / f"{SLUG}.jpg"
 URL = f"https://bergstromgis.com/work/{SLUG}.html"
-REPO = None      # set to the GitHub URL once the repo exists, then rebuild
+REPO = "https://github.com/dulcetberg/rideshare-after-dark"
 FIG = ROOT / "figures"
 
 DESCRIPTION = ("Eight million Uber and Lyft trips in one month show two Chicagos after midnight: one going home "
